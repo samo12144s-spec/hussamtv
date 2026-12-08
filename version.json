@@ -1,6 +1,6 @@
 {
-    "apk": "https://github.com/samo12144s-spec/hussamtv/releases/download/v3.3/HUSSAM_TV.apk",
-    "versionCode": 27,
-    "versionName": "3.3",
-    "notes": "اختصارات الجهاز (الواي فاي وHDMI)، مطابقة المواقيت مع مسجدك، الوقت حسب مدينتك، قسم الويدجت، صور التطبيقات من موبايلك، واللغة الفرنسية"
+    "apk": "https://github.com/samo12144s-spec/hussamtv/releases/download/v3.3.1/HUSSAM_TV.apk",
+    "versionCode": 28,
+    "versionName": "3.3.1",
+    "notes": "إصلاح دقة الساعة والأذان، والأذان فوق تطبيقات القنوات، والبحث عن المدن بالعربي، وشاشة التوقف"
 }
