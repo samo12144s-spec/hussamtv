@@ -26,6 +26,7 @@
 - 🕌 **مواقيت الصلاة لمدينتك** مع عدّاد للصلاة القادمة ووقت الإقامة، و«مطابقة مع مسجدي» لتمشي المواقيت مثل مسجدك.
 - 📢 **الأذان** بصوت جميل مع أنيميشن، حتى لو كنت تتفرج على فيلم أو قناة: يوقفها ثم يرجعك إليها. وأي زر بالريموت يوقف الأذان.
 - 📖 **القرآن الكريم** بأصوات أشهر القرّاء، و**أذكار الصباح والمساء**، وسورة الكهف يوم الجمعة.
+- 📖 **المصحف كاملاً** بتقليب الصفحات وتلاوة مع تعليم الآية وتفسير، و📻 **الإذاعات الإسلامية** مباشرة.
 - 🏝️ **Dynamic Island** في أعلى الشاشة: الصلاة القادمة والطقس وآيات وأدعية.
 - 🌙 **شاشة توقف** بالساعة (رقمية أو بعقارب) والحديث الشريف والمواقيت.
 - 🧩 **ويدجت** تحرّكها وتكبّرها كما تحب: الساعة، الطقس، المواقيت، التقويم، عدّاد رمضان، عيد الميلاد.
@@ -68,6 +69,7 @@
 - 🕌 **Prayer times for your city**, a countdown to the next prayer and the iqama, and "Match my mosque".
 - 📢 **The adhan** with an animation, even over a film or a TV channel: it pauses it, then takes you back. Any remote key stops it.
 - 📖 **The Holy Quran** by well-known reciters, **morning and evening adhkar**, Surat al-Kahf on Friday.
+- 📖 **The full mushaf** with recitation, ayah highlighting and tafsir (in Arabic), and 📻 **live Islamic radios**.
 - 🏝️ A **Dynamic Island**, a **screensaver** with a hadith, **widgets** you can move and resize, **themes and wallpapers**.
 - 📺 **TV shortcuts** (Wi-Fi, HDMI inputs, sound, picture), a **fast mode** for weak devices, and **in-app updates**.
 
